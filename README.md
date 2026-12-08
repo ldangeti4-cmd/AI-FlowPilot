@@ -1,4 +1,4 @@
-# AIFlowPilot
+# AI-FlowPilot
 
 AI-FlowPilot is an AI-powered operations assistant that provides a single view of enterprise jobs, application logs, data quality issues, and store credit exceptions. It collects information from multiple sources, analyzes issues, identifies possible causes, and recommends the next best action. Recommendations are delivered through dashboards and Microsoft Teams, helping support teams respond faster. A key principle of this solution is human approval. The AI provides recommendations, but all operational actions remain under human control. After approval, the outcome is verified and reported back to the team.
 
